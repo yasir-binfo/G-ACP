@@ -1,0 +1,454 @@
+>Cluster 0
+0	38aa, >acp11... *
+1	38aa, >acp12... at 100.00%
+>Cluster 1
+0	35aa, >acp7... at 97.14%
+1	35aa, >acp8... at 97.14%
+2	35aa, >acp13... at 97.14%
+3	35aa, >acp14... at 97.14%
+4	35aa, >acp15... at 97.14%
+5	38aa, >acp73... *
+6	38aa, >acp74... at 100.00%
+7	38aa, >acp211... at 97.37%
+8	35aa, >acp41... at 97.14%
+>Cluster 2
+0	31aa, >acp9... *
+1	31aa, >acp10... at 100.00%
+>Cluster 3
+0	23aa, >acp75... at 100.00%
+1	19aa, >acp82... at 100.00%
+2	18aa, >acp115... at 100.00%
+3	15aa, >acp121... at 93.33%
+4	12aa, >acp122... at 91.67%
+5	31aa, >acp130... *
+6	23aa, >acp212... at 91.30%
+>Cluster 4
+0	30aa, >acp51... *
+1	30aa, >acp1... at 100.00%
+2	30aa, >acp2... at 100.00%
+>Cluster 5
+0	30aa, >acp223... *
+1	30aa, >acp224... at 100.00%
+2	30aa, >acp225... at 96.67%
+3	30aa, >acp226... at 96.67%
+4	30aa, >acp_232... at 100.00%
+5	30aa, >acp_233... at 100.00%
+6	30aa, >acp_234... at 96.67%
+7	30aa, >acp_235... at 96.67%
+8	30aa, >acp21... at 100.00%
+9	30aa, >acp22... at 100.00%
+10	30aa, >acp23... at 96.67%
+11	30aa, >acp24... at 96.67%
+12	30aa, >acp29... at 100.00%
+13	30aa, >acp30... at 100.00%
+14	30aa, >acp31... at 96.67%
+15	30aa, >acp32... at 96.67%
+>Cluster 6
+0	30aa, >acp_255... *
+1	30aa, >acp_256... at 100.00%
+2	30aa, >acp_257... at 100.00%
+3	30aa, >acp_258... at 100.00%
+4	30aa, >acp_259... at 100.00%
+5	30aa, >acp_260... at 100.00%
+6	30aa, >acp_273... at 100.00%
+7	30aa, >acp_274... at 100.00%
+8	30aa, >acp_275... at 100.00%
+9	30aa, >acp_276... at 100.00%
+10	30aa, >acp_277... at 100.00%
+11	30aa, >acp_278... at 100.00%
+>Cluster 7
+0	27aa, >acp22... *
+>Cluster 8
+0	27aa, >acp15... *
+>Cluster 9
+0	27aa, >acp16... *
+1	27aa, >acp17... at 92.59%
+>Cluster 10
+0	27aa, >acp18... *
+>Cluster 11
+0	27aa, >acp19... *
+>Cluster 12
+0	27aa, >acp20... *
+>Cluster 13
+0	26aa, >acp23... *
+1	26aa, >acp24... at 92.31%
+2	26aa, >acp25... at 96.15%
+3	26aa, >acp26... at 92.31%
+4	26aa, >acp27... at 96.15%
+5	26aa, >acp28... at 92.31%
+>Cluster 14
+0	26aa, >acp29... *
+1	26aa, >acp30... at 92.31%
+2	26aa, >acp31... at 96.15%
+3	26aa, >acp32... at 92.31%
+>Cluster 15
+0	26aa, >acp139... *
+>Cluster 16
+0	26aa, >acp186... *
+>Cluster 17
+0	23aa, >acp71... *
+1	23aa, >acp72... at 100.00%
+2	23aa, >acp83... at 95.65%
+3	23aa, >acp87... at 100.00%
+4	12aa, >acp173... at 100.00%
+5	17aa, >acp182... at 94.12%
+6	11aa, >acp198... at 100.00%
+7	23aa, >acp219... at 95.65%
+8	23aa, >acp220... at 95.65%
+>Cluster 18
+0	23aa, >acp76... *
+1	23aa, >acp77... at 91.30%
+2	23aa, >acp78... at 95.65%
+3	23aa, >acp221... at 95.65%
+>Cluster 19
+0	23aa, >acp117... *
+1	23aa, >acp124... at 100.00%
+>Cluster 20
+0	23aa, >acp123... *
+>Cluster 21
+0	23aa, >acp131... *
+>Cluster 22
+0	23aa, >acp136... *
+>Cluster 23
+0	23aa, >acp207... *
+>Cluster 24
+0	23aa, >acp208... *
+1	23aa, >acp215... at 95.65%
+>Cluster 25
+0	12aa, >acp33... at 100.00%
+1	22aa, >acp35... *
+>Cluster 26
+0	22aa, >acp92... *
+>Cluster 27
+0	22aa, >acp114... *
+1	22aa, >acp116... at 100.00%
+>Cluster 28
+0	13aa, >acp161... at 100.00%
+1	15aa, >acp162... at 93.33%
+2	22aa, >acp163... *
+>Cluster 29
+0	22aa, >acp164... *
+>Cluster 30
+0	22aa, >acp_249... *
+1	22aa, >acp_250... at 100.00%
+2	22aa, >acp_251... at 100.00%
+3	22aa, >acp_252... at 100.00%
+4	22aa, >acp_253... at 100.00%
+5	22aa, >acp_254... at 100.00%
+6	22aa, >acp_267... at 100.00%
+7	22aa, >acp_268... at 100.00%
+8	22aa, >acp_269... at 100.00%
+9	22aa, >acp_270... at 100.00%
+10	22aa, >acp_271... at 100.00%
+11	22aa, >acp_272... at 100.00%
+>Cluster 31
+0	21aa, >acp1... *
+1	21aa, >acp2... at 100.00%
+2	21aa, >acp3... at 100.00%
+3	21aa, >acp4... at 100.00%
+4	21aa, >acp5... at 100.00%
+5	21aa, >acp6... at 100.00%
+>Cluster 32
+0	21aa, >acp79... *
+>Cluster 33
+0	21aa, >acp_237... *
+>Cluster 34
+0	20aa, >acp135... *
+>Cluster 35
+0	20aa, >acp_243... *
+1	20aa, >acp_244... at 100.00%
+2	20aa, >acp_245... at 100.00%
+3	20aa, >acp_246... at 100.00%
+4	20aa, >acp_247... at 100.00%
+5	20aa, >acp_248... at 100.00%
+6	20aa, >acp_261... at 100.00%
+7	20aa, >acp_262... at 100.00%
+8	20aa, >acp_263... at 100.00%
+9	20aa, >acp_264... at 100.00%
+10	20aa, >acp_265... at 100.00%
+11	20aa, >acp_266... at 100.00%
+>Cluster 36
+0	20aa, >acp33... *
+1	20aa, >acp34... at 100.00%
+>Cluster 37
+0	20aa, >acp35... *
+1	20aa, >acp36... at 100.00%
+>Cluster 38
+0	19aa, >acp80... *
+1	19aa, >acp81... at 100.00%
+2	11aa, >acp202... at 90.91%
+>Cluster 39
+0	17aa, >acp85... at 100.00%
+1	19aa, >acp86... *
+2	15aa, >acp88... at 100.00%
+3	15aa, >acp89... at 93.33%
+4	15aa, >acp94... at 93.33%
+5	17aa, >acp100... at 94.12%
+6	17aa, >acp109... at 100.00%
+7	12aa, >acp137... at 100.00%
+8	16aa, >acp140... at 100.00%
+9	19aa, >acp213... at 100.00%
+10	19aa, >acp216... at 100.00%
+11	15aa, >acp217... at 100.00%
+>Cluster 40
+0	19aa, >acp91... *
+1	11aa, >acp201... at 90.91%
+>Cluster 41
+0	19aa, >acp138... *
+>Cluster 42
+0	19aa, >acp42... *
+>Cluster 43
+0	18aa, >acp36... *
+1	12aa, >acp_236... at 100.00%
+2	12aa, >acp_238... at 100.00%
+3	12aa, >acp_239... at 100.00%
+>Cluster 44
+0	18aa, >acp37... *
+1	18aa, >acp49... at 94.44%
+>Cluster 45
+0	18aa, >acp38... *
+>Cluster 46
+0	18aa, >acp39... *
+>Cluster 47
+0	18aa, >acp40... *
+1	18aa, >acp41... at 94.44%
+2	18aa, >acp42... at 94.44%
+3	18aa, >acp44... at 94.44%
+4	18aa, >acp45... at 94.44%
+5	18aa, >acp47... at 94.44%
+6	18aa, >acp48... at 94.44%
+>Cluster 48
+0	18aa, >acp43... *
+>Cluster 49
+0	18aa, >acp46... *
+>Cluster 50
+0	18aa, >acp50... *
+>Cluster 51
+0	17aa, >acp19... *
+1	17aa, >acp20... at 94.12%
+>Cluster 52
+0	17aa, >acp21... *
+>Cluster 53
+0	17aa, >acp176... *
+>Cluster 54
+0	17aa, >acp179... *
+>Cluster 55
+0	17aa, >acp185... *
+>Cluster 56
+0	17aa, >acp_303... *
+>Cluster 57
+0	16aa, >acp17... *
+>Cluster 58
+0	16aa, >acp18... *
+>Cluster 59
+0	13aa, >acp52... at 100.00%
+1	13aa, >acp53... at 92.31%
+2	16aa, >acp54... *
+3	16aa, >acp55... at 93.75%
+4	13aa, >acp3... at 100.00%
+5	13aa, >acp4... at 92.31%
+6	16aa, >acp5... at 100.00%
+7	16aa, >acp6... at 93.75%
+>Cluster 60
+0	16aa, >acp84... *
+>Cluster 61
+0	16aa, >acp168... *
+>Cluster 62
+0	16aa, >acp187... *
+1	16aa, >acp188... at 100.00%
+>Cluster 63
+0	15aa, >acp_279... at 100.00%
+1	15aa, >acp_280... at 100.00%
+2	15aa, >acp_282... at 93.33%
+3	15aa, >acp_286... at 100.00%
+4	15aa, >acp_287... at 100.00%
+5	15aa, >acp_288... at 93.33%
+6	16aa, >acp_289... *
+7	15aa, >acp_297... at 93.33%
+8	15aa, >acp_301... at 100.00%
+>Cluster 64
+0	15aa, >acp90... *
+>Cluster 65
+0	15aa, >acp96... *
+>Cluster 66
+0	15aa, >acp101... *
+>Cluster 67
+0	15aa, >acp111... *
+>Cluster 68
+0	15aa, >acp167... *
+>Cluster 69
+0	15aa, >acp169... *
+1	12aa, >acp172... at 100.00%
+>Cluster 70
+0	15aa, >acp_281... *
+1	15aa, >acp_283... at 93.33%
+2	15aa, >acp_285... at 93.33%
+3	15aa, >acp_300... at 100.00%
+>Cluster 71
+0	15aa, >acp_284... *
+>Cluster 72
+0	15aa, >acp_290... *
+1	15aa, >acp_294... at 93.33%
+2	15aa, >acp_296... at 93.33%
+>Cluster 73
+0	15aa, >acp_291... *
+>Cluster 74
+0	15aa, >acp_292... *
+>Cluster 75
+0	15aa, >acp_295... *
+>Cluster 76
+0	15aa, >acp_298... *
+>Cluster 77
+0	15aa, >acp_299... *
+>Cluster 78
+0	14aa, >acp95... *
+1	13aa, >acp118... at 100.00%
+2	13aa, >acp119... at 92.31%
+3	14aa, >acp120... at 92.86%
+>Cluster 79
+0	13aa, >acp133... at 100.00%
+1	13aa, >acp147... at 92.31%
+2	14aa, >acp148... *
+>Cluster 80
+0	12aa, >acp99... at 91.67%
+1	13aa, >acp102... at 100.00%
+2	14aa, >acp149... *
+3	14aa, >acp150... at 92.86%
+4	11aa, >acp180... at 100.00%
+5	13aa, >acp184... at 92.31%
+6	13aa, >acp222... at 92.31%
+>Cluster 81
+0	13aa, >acp16... *
+>Cluster 82
+0	13aa, >acp93... *
+1	13aa, >acp98... at 92.31%
+2	13aa, >acp126... at 92.31%
+3	13aa, >acp153... at 92.31%
+4	13aa, >acp154... at 92.31%
+5	13aa, >acp155... at 92.31%
+6	13aa, >acp156... at 92.31%
+7	13aa, >acp181... at 92.31%
+>Cluster 83
+0	13aa, >acp103... *
+1	12aa, >acp134... at 100.00%
+2	13aa, >acp218... at 92.31%
+>Cluster 84
+0	13aa, >acp104... *
+>Cluster 85
+0	13aa, >acp110... *
+1	13aa, >acp125... at 100.00%
+>Cluster 86
+0	13aa, >acp112... *
+1	13aa, >acp113... at 92.31%
+2	13aa, >acp128... at 92.31%
+3	13aa, >acp129... at 92.31%
+>Cluster 87
+0	13aa, >acp127... *
+>Cluster 88
+0	13aa, >acp132... *
+1	12aa, >acp141... at 91.67%
+>Cluster 89
+0	13aa, >acp142... *
+1	13aa, >acp144... at 92.31%
+2	13aa, >acp214... at 92.31%
+>Cluster 90
+0	13aa, >acp143... *
+>Cluster 91
+0	13aa, >acp145... *
+>Cluster 92
+0	13aa, >acp146... *
+>Cluster 93
+0	13aa, >acp151... *
+>Cluster 94
+0	13aa, >acp166... *
+>Cluster 95
+0	13aa, >acp175... *
+>Cluster 96
+0	13aa, >acp177... *
+1	13aa, >acp178... at 92.31%
+>Cluster 97
+0	13aa, >acp183... *
+>Cluster 98
+0	13aa, >acp_302... *
+1	13aa, >acp_304... at 100.00%
+2	13aa, >acp_305... at 92.31%
+3	13aa, >acp_306... at 92.31%
+4	13aa, >acp_307... at 100.00%
+5	13aa, >acp_308... at 100.00%
+6	13aa, >acp_309... at 92.31%
+7	13aa, >acp_310... at 92.31%
+8	13aa, >acp_311... at 100.00%
+9	13aa, >acp_312... at 100.00%
+>Cluster 99
+0	13aa, >acp_313... *
+>Cluster 100
+0	13aa, >acp_314... *
+>Cluster 101
+0	12aa, >acp97... *
+>Cluster 102
+0	12aa, >acp165... *
+>Cluster 103
+0	12aa, >acp171... *
+>Cluster 104
+0	12aa, >acp191... *
+1	11aa, >acp200... at 90.91%
+>Cluster 105
+0	12aa, >acp199... *
+>Cluster 106
+0	12aa, >acp_315... *
+1	12aa, >acp_316... at 100.00%
+2	12aa, >acp_317... at 91.67%
+3	12aa, >acp_318... at 91.67%
+4	12aa, >acp_322... at 91.67%
+5	12aa, >acp_323... at 91.67%
+>Cluster 107
+0	12aa, >acp_319... *
+1	12aa, >acp_325... at 91.67%
+>Cluster 108
+0	12aa, >acp_320... *
+>Cluster 109
+0	12aa, >acp_321... *
+1	12aa, >acp_326... at 91.67%
+>Cluster 110
+0	12aa, >acp_324... *
+>Cluster 111
+0	11aa, >acp56... *
+1	11aa, >acp58... at 90.91%
+2	11aa, >acp60... at 100.00%
+3	11aa, >acp62... at 90.91%
+4	11aa, >acp64... at 100.00%
+5	11aa, >acp67... at 90.91%
+6	11aa, >acp68... at 90.91%
+7	11aa, >acp229... at 90.91%
+8	11aa, >acp231... at 100.00%
+9	11aa, >acp7... at 100.00%
+10	11aa, >acp9... at 90.91%
+11	11aa, >acp11... at 100.00%
+12	11aa, >acp13... at 90.91%
+13	11aa, >acp25... at 90.91%
+14	11aa, >acp27... at 100.00%
+15	11aa, >acp37... at 90.91%
+16	11aa, >acp39... at 100.00%
+>Cluster 112
+0	11aa, >acp57... *
+1	11aa, >acp61... at 100.00%
+2	11aa, >acp65... at 100.00%
+3	11aa, >acp66... at 100.00%
+4	11aa, >acp8... at 100.00%
+5	11aa, >acp12... at 100.00%
+6	11aa, >acp28... at 100.00%
+7	11aa, >acp40... at 100.00%
+>Cluster 113
+0	11aa, >acp59... *
+1	11aa, >acp63... at 100.00%
+2	11aa, >acp69... at 100.00%
+3	11aa, >acp70... at 100.00%
+4	11aa, >acp230... at 100.00%
+5	11aa, >acp10... at 100.00%
+6	11aa, >acp14... at 100.00%
+7	11aa, >acp26... at 100.00%
+8	11aa, >acp38... at 100.00%
+>Cluster 114
+0	11aa, >acp190... *
+>Cluster 115
+0	11aa, >acp195... *
